@@ -1,0 +1,7 @@
+Air Quality. Autors: Saverio De Vito. UCI Machine Learning Repository, 2008.
+Datu kopas lapa: https://archive.ics.uci.edu/dataset/360/air+quality
+DOI: https://doi.org/10.24432/C59K5F
+Lejupielāde: https://archive.ics.uci.edu/static/public/360/air+quality.zip
+Lejupielādes datums: 30.11.2026.
+AirQualityUCI.csv izņemts no avota arhīva bez izmaiņām.
+UCI licences laukā norādīta CC BY 4.0. Datu aprakstā autors norāda izmantošanu pētniecībai.
